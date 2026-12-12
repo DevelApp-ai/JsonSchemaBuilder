@@ -24,7 +24,7 @@
          requires System.Text.Json 11, whose internal serializer contracts break
          JsonSchema.FromText at runtime on a .NET 8 host -->
     <PackageReference Include="JsonSchema.Net" Version="9.6.0" />
-    <PackageReference Include="System.Text.Json" Version="10.0.5" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
